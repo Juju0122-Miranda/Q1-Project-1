@@ -1,0 +1,64 @@
+body{
+background-image: url(https://i.pinimg.com/736x/bf/f5/bf/bff5bfaf0f776f33854fd7ce4ca78fc1.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+#introduction{
+
+background-size: 100%;
+background-repeat:no-repeat;
+background-image:url(https://i.pinimg.com/736x/ff/6c/4f/ff6c4ff61c8e5edd27844baa94aa6da5.jpg);
+box-shadow: 0 2px 8px #FFFFFF;
+border-radius: 30px;
+display:block;
+margin:auto;
+width:50%;
+}
+
+#Myself{
+
+background-size:100%;
+background-color:#ece9e2;
+box-shadow: 0 2px 8px #545432;
+border-radius: 30px;
+margin:auto;
+width:50%;
+}
+
+
+#Contacts{
+	background-color:#aed3ec;
+	font-family:Monotype Corsiva;
+	padding: 30px;
+	border-radius: 15px;
+	width: 400px;
+	margin: auto;
+	height: auto;
+	box-shadow:0 4px 10px rgba(171, 219, 227);
+	border: 1px dotted white;
+	text-align: center;
+}
+
+#Form{
+	background-color:#ece9e2;
+	padding: 30px;
+	border-radius: 10px;
+	width: 700px;
+	margin: auto;
+	box-shadow: 0 4px 10px rgba(171, 219, 227);
+	border: 1px dotted white;
+	text-align: center;
+	font-size: 18px;
+}
+
+button, input[type="reset"]{
+	font-size: 18px;
+	font-family: Times New Roman;
+	background-color:cream;
+	border-radius:15px;
+}
+
+
+
+
